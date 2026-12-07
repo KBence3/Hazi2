@@ -1,0 +1,30 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 18
+VisualStudioVersion = 18.10.12210.168
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BookClub", "BookClub\BookClub.csproj", "{7A9B4C31-9D52-4F29-8E1A-4C3D7E11A101}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BookClub.Tests", "BookClub.Tests\BookClub.Tests.csproj", "{958D1559-AA9F-E082-464D-32C44E5A4628}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{7A9B4C31-9D52-4F29-8E1A-4C3D7E11A101}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7A9B4C31-9D52-4F29-8E1A-4C3D7E11A101}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7A9B4C31-9D52-4F29-8E1A-4C3D7E11A101}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7A9B4C31-9D52-4F29-8E1A-4C3D7E11A101}.Release|Any CPU.Build.0 = Release|Any CPU
+		{958D1559-AA9F-E082-464D-32C44E5A4628}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{958D1559-AA9F-E082-464D-32C44E5A4628}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{958D1559-AA9F-E082-464D-32C44E5A4628}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{958D1559-AA9F-E082-464D-32C44E5A4628}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {B80F1D10-D5B6-48E9-B830-5B9C048124AD}
+	EndGlobalSection
+EndGlobal
