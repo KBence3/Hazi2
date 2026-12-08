@@ -2,39 +2,31 @@ using System.Diagnostics;
 using System.Text.Json;
 using BookClub;
 
-// Terheléses teszt: nagy adatmennyiséggel tölti fel az alkalmazást, majd sok műveletet futtat,
-// és mérésekkel jelzi, hol lassul le a rendszer.
-//
-// Használat: dotnet run -c Release -- [klubok száma] [tagok száma] [könyvek száma]
-// Alapértelmezés: 50 klub, 2000 tag, 200 könyv (kb. 500 esemény, 7-8 ezer jelentkezés).
-
 int clubCount = args.Length > 0 ? int.Parse(args[0]) : 50;
 int memberCount = args.Length > 1 ? int.Parse(args[1]) : 2000;
 int bookCount = args.Length > 2 ? int.Parse(args[2]) : 200;
 
-var random = new Random(42); // rögzített mag: a futások összehasonlíthatók
-var now = DateTime.Now;      // az alkalmazás is a valós időt használja (DateTime.Now)
+var random = new Random(42);
+var now = DateTime.Now;
 
 Console.WriteLine($"Terheléses teszt: {clubCount} klub, {memberCount} tag, {bookCount} könyv");
 
-// 1. Adatgenerálás (a mérésben nem szerepel)
+// Adatgenerálás
 string path = Path.GetTempFileName();
 var generated = DataGenerator.WriteJsonFile(path, clubCount, memberCount, bookCount, random, now);
-Console.WriteLine($"Generált adat: {generated.Events} esemény, {generated.Registrations} jelentkezés, " +
-                  $"{generated.Reviews} értékelés, JSON mérete: {new FileInfo(path).Length / 1024 / 1024} MB\n");
+Console.WriteLine($"Generált adat: {generated.Events} esemény, {generated.Registrations} jelentkezés, " + $"{generated.Reviews} értékelés, JSON mérete: {new FileInfo(path).Length / 1024 / 1024} MB\n");
 
-// 2. Betöltés és ellenőrzés
+//Betöltés és ellenőrzés
 DataStore data = null!;
 Measure("Betöltés + ellenőrzés", 1, () => data = DataStore.Load(path));
 File.Delete(path);
 
-// A betöltött felhasználókból szerepkör szerinti objektumok készülnek (ahogy a Program.cs is csinálja)
+// A betöltött felhasználókból szerepkör szerinti objektumok készülnek
 var members = data.Members.Where(u => u.Role == "member").ToDictionary(u => u.MemberId,
     u => new Member { MemberId = u.MemberId, Name = u.Name, Email = u.Email, Role = u.Role });
 var leaders = data.Members.Where(u => u.Role == "club_leader").ToDictionary(u => u.MemberId,
     u => new ClubLeader { MemberId = u.MemberId, Name = u.Name, Email = u.Email, Role = u.Role });
 var admin = new Administrator { MemberId = "A1", Name = "Admin", Email = "admin@example.com", Role = "administrator" };
-
 var memberList = members.Values.ToList();
 var clubsById = data.Clubs.ToDictionary(c => c.ClubId);
 var eventsById = data.Events.ToDictionary(e => e.EventId);
@@ -47,7 +39,7 @@ Measure("Események keresése", searchCount, () =>
     for (int i = 0; i < searchCount; i++)
         found += memberList[random.Next(memberList.Count)].SearchEvents(data).Count();
 });
-Console.WriteLine($"    (átlag {found / searchCount} találat tagonként)");
+Console.WriteLine($"   (átlag {found / searchCount} találat tagonként)");
 
 // 4. Jelentkezések: olyan (tag, esemény) párok, ahol a tag a klub tagja és még nem jelentkezett
 var registeredPairs = data.Registrations.Select(r => (r.EventId, r.MemberId)).ToHashSet();
