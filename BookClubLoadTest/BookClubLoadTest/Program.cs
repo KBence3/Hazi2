@@ -16,7 +16,7 @@ string path = Path.GetTempFileName();
 var generated = DataGenerator.WriteJsonFile(path, clubCount, memberCount, bookCount, random, now);
 Console.WriteLine($"Generált adat: {generated.Events} esemény, {generated.Registrations} jelentkezés, " + $"{generated.Reviews} értékelés, JSON mérete: {new FileInfo(path).Length / 1024 / 1024} MB\n");
 
-//Betöltés és ellenőrzés
+// Betöltés és ellenőrzés
 DataStore data = null!;
 Measure("Betöltés + ellenőrzés", 1, () => data = DataStore.Load(path));
 File.Delete(path);
@@ -31,7 +31,7 @@ var memberList = members.Values.ToList();
 var clubsById = data.Clubs.ToDictionary(c => c.ClubId);
 var eventsById = data.Events.ToDictionary(e => e.EventId);
 
-// 3. Események keresése sok különböző taggal
+// Események keresése sok különböző taggal
 int searchCount = 2000;
 long found = 0;
 Measure("Események keresése", searchCount, () =>
@@ -41,7 +41,7 @@ Measure("Események keresése", searchCount, () =>
 });
 Console.WriteLine($"   (átlag {found / searchCount} találat tagonként)");
 
-// 4. Jelentkezések: olyan (tag, esemény) párok, ahol a tag a klub tagja és még nem jelentkezett
+// Jelentkezések: olyan (tag, esemény) párok, ahol a tag a klub tagja és még nem jelentkezett
 var registeredPairs = data.Registrations.Select(r => (r.EventId, r.MemberId)).ToHashSet();
 var openEvents = data.Events.Where(e => e.IsRegistrationOpen(now)).ToList();
 var pairs = new List<(Member Member, Events Event)>();
@@ -63,7 +63,7 @@ var newRegistrations = data.Registrations.Skip(registrationsBefore).ToList();
 Console.WriteLine($"    (elfogadott: {newRegistrations.Count(r => r.Status == "confirmed")}, " +
                   $"várólistás: {newRegistrations.Count(r => r.Status == "waitlisted")})");
 
-// 5. Lemondások (a felszabaduló helyeket a várólista tölti fel)
+// Lemondások (a felszabaduló helyeket a várólista tölti fel)
 var toCancel = data.Registrations
     .Where(r => r.Status == "confirmed" && eventsById[r.EventId].IsRegistrationOpen(now))
     .Take(1500).ToList();
@@ -73,7 +73,7 @@ Measure("Jelentkezés lemondása", toCancel.Count, () =>
         members[reg.MemberId].CancelRegistration(data, reg);
 });
 
-// 6. Új események létrehozása a klubvezetőkkel
+// Új események létrehozása a klubvezetőkkel
 int created = 0;
 Measure("Esemény létrehozása", clubCount, () =>
 {
@@ -90,7 +90,7 @@ Measure("Esemény létrehozása", clubCount, () =>
     }
 });
 
-// 7. Értékelések leadása és módosítása
+// Értékelések leadása és módosítása
 var reviewedPairs = data.Reviews.Select(r => (r.BookId, r.MemberId)).ToHashSet();
 var newReviews = new List<(Member, Books)>();
 attempts = 0;
@@ -113,10 +113,10 @@ Measure("Értékelés módosítása", addedReviews.Count, () =>
         members[review.MemberId].UpdateReview(review, random.Next(1, 11), "Módosítva");
 });
 
-// 8. Statisztikák a teljes időszakra (az eredmény lusta, ezért a ToList() járja végig)
+// Statisztikák a teljes időszakra
 var from = now.AddYears(-2);
 var to = now.AddYears(2);
-int clubStatCount = 3;   // a klubstatisztika lassú, ezért kevesebbszer futtatjuk
+int clubStatCount = 3;
 int bookStatCount = 20;
 Measure("Legaktívabb klubok", clubStatCount, () =>
 {
@@ -127,7 +127,7 @@ Measure("Toplistás könyvek", bookStatCount, () =>
     for (int i = 0; i < bookStatCount; i++) admin.GetTopBooks(data, from, to).ToList();
 });
 
-// 9. Összegzés
+// Összegzés
 long memory = GC.GetTotalMemory(forceFullCollection: true) / 1024 / 1024;
 GC.KeepAlive(data);
 Console.WriteLine($"\nMemóriahasználat a teszt végén: kb. {memory} MB");
@@ -157,7 +157,6 @@ public class GeneratedCounts
     }
 }
 
-/// <summary>Érvényes, nagy méretű JSON-fájlt állít elő a feladat szerkezetében.</summary>
 public static class DataGenerator
 {
     public static GeneratedCounts WriteJsonFile(string path, int clubCount, int memberCount, int bookCount,
@@ -196,7 +195,6 @@ public static class DataGenerator
             for (int e = 0; e < 10; e++)
             {
                 eventNumber++;
-                // klubonként 5 már megtartott (a statisztikához) és 5 jövőbeli esemény (a jelentkezésekhez)
                 bool past = e < 5;
                 var dateTime = (past ? now.AddDays(-random.Next(5, 300)) : now.AddDays(random.Next(30, 330)))
                                .Date.AddHours(18);
@@ -207,8 +205,6 @@ public static class DataGenerator
                     title = $"Est {eventNumber}", dateTime = dateTime.ToString("s"), location = "Terem",
                     maxCapacity = capacity, deadline = dateTime.AddDays(-1).ToString("s"), active = true
                 });
-
-                // az első "capacity" jelentkező elfogadott, a többi várólistás
                 var firstRegistration = past ? dateTime.AddDays(-20) : now.AddDays(-30);
                 int applicants = Math.Min(memberIds.Count, random.Next(capacity / 2, capacity + 6));
                 for (int a = 0; a < applicants; a++)
