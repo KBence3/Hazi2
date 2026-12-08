@@ -1,0 +1,64 @@
+C:\Users\barna\Desktop\Egyetem\3. félév\Szoftvertechnológia és technikák\Házi2.3\KonyvKlub_javitott\BookClub\bin\Debug\net8.0\data.json
+C:\Users\barna\Desktop\Egyetem\3. félév\Szoftvertechnológia és technikák\Házi2.3\KonyvKlub_javitott\BookClub\bin\Debug\net8.0\BookClub.exe
+C:\Users\barna\Desktop\Egyetem\3. félév\Szoftvertechnológia és technikák\Házi2.3\KonyvKlub_javitott\BookClub\bin\Debug\net8.0\BookClub.deps.json
+C:\Users\barna\Desktop\Egyetem\3. félév\Szoftvertechnológia és technikák\Házi2.3\KonyvKlub_javitott\BookClub\bin\Debug\net8.0\BookClub.runtimeconfig.json
+C:\Users\barna\Desktop\Egyetem\3. félév\Szoftvertechnológia és technikák\Házi2.3\KonyvKlub_javitott\BookClub\bin\Debug\net8.0\BookClub.dll
+C:\Users\barna\Desktop\Egyetem\3. félév\Szoftvertechnológia és technikák\Házi2.3\KonyvKlub_javitott\BookClub\bin\Debug\net8.0\BookClub.pdb
+C:\Users\barna\Desktop\Egyetem\3. félév\Szoftvertechnológia és technikák\Házi2.3\KonyvKlub_javitott\BookClub\obj\Debug\net8.0\BookClub.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\barna\Desktop\Egyetem\3. félév\Szoftvertechnológia és technikák\Házi2.3\KonyvKlub_javitott\BookClub\obj\Debug\net8.0\BookClub.AssemblyInfoInputs.cache
+C:\Users\barna\Desktop\Egyetem\3. félév\Szoftvertechnológia és technikák\Házi2.3\KonyvKlub_javitott\BookClub\obj\Debug\net8.0\BookClub.AssemblyInfo.cs
+C:\Users\barna\Desktop\Egyetem\3. félév\Szoftvertechnológia és technikák\Házi2.3\KonyvKlub_javitott\BookClub\obj\Debug\net8.0\BookClub.csproj.CoreCompileInputs.cache
+C:\Users\barna\Desktop\Egyetem\3. félév\Szoftvertechnológia és technikák\Házi2.3\KonyvKlub_javitott\BookClub\obj\Debug\net8.0\BookClub.dll
+C:\Users\barna\Desktop\Egyetem\3. félév\Szoftvertechnológia és technikák\Házi2.3\KonyvKlub_javitott\BookClub\obj\Debug\net8.0\refint\BookClub.dll
+C:\Users\barna\Desktop\Egyetem\3. félév\Szoftvertechnológia és technikák\Házi2.3\KonyvKlub_javitott\BookClub\obj\Debug\net8.0\BookClub.pdb
+C:\Users\barna\Desktop\Egyetem\3. félév\Szoftvertechnológia és technikák\Házi2.3\KonyvKlub_javitott\BookClub\obj\Debug\net8.0\BookClub.genruntimeconfig.cache
+C:\Users\barna\Desktop\Egyetem\3. félév\Szoftvertechnológia és technikák\Házi2.3\KonyvKlub_javitott\BookClub\obj\Debug\net8.0\ref\BookClub.dll
+C:\Users\barna\Desktop\Egyetem\3. félév\Szoftvertechnológia és technikák\Házi2.3\KonyvKlub_javitott\BookClub\obj\Debug\net8.0\BookClub.csproj.Up2Date
+C:\Users\barna\Desktop\Egyetem\3. félév\Szoftvertechnológia és technikák\Házi\BookClub\bin\Debug\net8.0\data.json
+C:\Users\barna\Desktop\Egyetem\3. félév\Szoftvertechnológia és technikák\Házi\BookClub\bin\Debug\net8.0\BookClub.exe
+C:\Users\barna\Desktop\Egyetem\3. félév\Szoftvertechnológia és technikák\Házi\BookClub\bin\Debug\net8.0\BookClub.deps.json
+C:\Users\barna\Desktop\Egyetem\3. félév\Szoftvertechnológia és technikák\Házi\BookClub\bin\Debug\net8.0\BookClub.runtimeconfig.json
+C:\Users\barna\Desktop\Egyetem\3. félév\Szoftvertechnológia és technikák\Házi\BookClub\bin\Debug\net8.0\BookClub.dll
+C:\Users\barna\Desktop\Egyetem\3. félév\Szoftvertechnológia és technikák\Házi\BookClub\bin\Debug\net8.0\BookClub.pdb
+C:\Users\barna\Desktop\Egyetem\3. félév\Szoftvertechnológia és technikák\Házi\BookClub\obj\Debug\net8.0\BookClub.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\barna\Desktop\Egyetem\3. félév\Szoftvertechnológia és technikák\Házi\BookClub\obj\Debug\net8.0\BookClub.AssemblyInfoInputs.cache
+C:\Users\barna\Desktop\Egyetem\3. félév\Szoftvertechnológia és technikák\Házi\BookClub\obj\Debug\net8.0\BookClub.AssemblyInfo.cs
+C:\Users\barna\Desktop\Egyetem\3. félév\Szoftvertechnológia és technikák\Házi\BookClub\obj\Debug\net8.0\BookClub.csproj.CoreCompileInputs.cache
+C:\Users\barna\Desktop\Egyetem\3. félév\Szoftvertechnológia és technikák\Házi\BookClub\obj\Debug\net8.0\BookClub.dll
+C:\Users\barna\Desktop\Egyetem\3. félév\Szoftvertechnológia és technikák\Házi\BookClub\obj\Debug\net8.0\refint\BookClub.dll
+C:\Users\barna\Desktop\Egyetem\3. félév\Szoftvertechnológia és technikák\Házi\BookClub\obj\Debug\net8.0\BookClub.pdb
+C:\Users\barna\Desktop\Egyetem\3. félév\Szoftvertechnológia és technikák\Házi\BookClub\obj\Debug\net8.0\BookClub.genruntimeconfig.cache
+C:\Users\barna\Desktop\Egyetem\3. félév\Szoftvertechnológia és technikák\Házi\BookClub\obj\Debug\net8.0\ref\BookClub.dll
+C:\Users\barna\Desktop\Egyetem\3. félév\Szoftvertechnológia és technikák\Házi\BookClub\obj\Debug\net8.0\BookClub.csproj.Up2Date
+C:\Users\barna\Desktop\Egyetem\3. félév\Szoftvertechnológia és technikák\KészHázi\Házi\Házi\BookClub\bin\Debug\net8.0\data.json
+C:\Users\barna\Desktop\Egyetem\3. félév\Szoftvertechnológia és technikák\KészHázi\Házi\Házi\BookClub\bin\Debug\net8.0\BookClub.exe
+C:\Users\barna\Desktop\Egyetem\3. félév\Szoftvertechnológia és technikák\KészHázi\Házi\Házi\BookClub\bin\Debug\net8.0\BookClub.deps.json
+C:\Users\barna\Desktop\Egyetem\3. félév\Szoftvertechnológia és technikák\KészHázi\Házi\Házi\BookClub\bin\Debug\net8.0\BookClub.runtimeconfig.json
+C:\Users\barna\Desktop\Egyetem\3. félév\Szoftvertechnológia és technikák\KészHázi\Házi\Házi\BookClub\bin\Debug\net8.0\BookClub.dll
+C:\Users\barna\Desktop\Egyetem\3. félév\Szoftvertechnológia és technikák\KészHázi\Házi\Házi\BookClub\bin\Debug\net8.0\BookClub.pdb
+C:\Users\barna\Desktop\Egyetem\3. félév\Szoftvertechnológia és technikák\KészHázi\Házi\Házi\BookClub\obj\Debug\net8.0\BookClub.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\barna\Desktop\Egyetem\3. félév\Szoftvertechnológia és technikák\KészHázi\Házi\Házi\BookClub\obj\Debug\net8.0\BookClub.AssemblyInfoInputs.cache
+C:\Users\barna\Desktop\Egyetem\3. félév\Szoftvertechnológia és technikák\KészHázi\Házi\Házi\BookClub\obj\Debug\net8.0\BookClub.AssemblyInfo.cs
+C:\Users\barna\Desktop\Egyetem\3. félév\Szoftvertechnológia és technikák\KészHázi\Házi\Házi\BookClub\obj\Debug\net8.0\BookClub.csproj.CoreCompileInputs.cache
+C:\Users\barna\Desktop\Egyetem\3. félév\Szoftvertechnológia és technikák\KészHázi\Házi\Házi\BookClub\obj\Debug\net8.0\BookClub.dll
+C:\Users\barna\Desktop\Egyetem\3. félév\Szoftvertechnológia és technikák\KészHázi\Házi\Házi\BookClub\obj\Debug\net8.0\refint\BookClub.dll
+C:\Users\barna\Desktop\Egyetem\3. félév\Szoftvertechnológia és technikák\KészHázi\Házi\Házi\BookClub\obj\Debug\net8.0\BookClub.pdb
+C:\Users\barna\Desktop\Egyetem\3. félév\Szoftvertechnológia és technikák\KészHázi\Házi\Házi\BookClub\obj\Debug\net8.0\BookClub.genruntimeconfig.cache
+C:\Users\barna\Desktop\Egyetem\3. félév\Szoftvertechnológia és technikák\KészHázi\Házi\Házi\BookClub\obj\Debug\net8.0\ref\BookClub.dll
+C:\Users\barna\Desktop\Egyetem\3. félév\Szoftvertechnológia és technikák\KészHázi\Házi\Házi\BookClub\obj\Debug\net8.0\BookClub.csproj.Up2Date
+D:\Hazi2\FullKeszHazi\Házi\BookClub\bin\Debug\net8.0\data.json
+D:\Hazi2\FullKeszHazi\Házi\BookClub\bin\Debug\net8.0\BookClub.exe
+D:\Hazi2\FullKeszHazi\Házi\BookClub\bin\Debug\net8.0\BookClub.deps.json
+D:\Hazi2\FullKeszHazi\Házi\BookClub\bin\Debug\net8.0\BookClub.runtimeconfig.json
+D:\Hazi2\FullKeszHazi\Házi\BookClub\bin\Debug\net8.0\BookClub.dll
+D:\Hazi2\FullKeszHazi\Házi\BookClub\bin\Debug\net8.0\BookClub.pdb
+D:\Hazi2\FullKeszHazi\Házi\BookClub\obj\Debug\net8.0\BookClub.GeneratedMSBuildEditorConfig.editorconfig
+D:\Hazi2\FullKeszHazi\Házi\BookClub\obj\Debug\net8.0\BookClub.AssemblyInfoInputs.cache
+D:\Hazi2\FullKeszHazi\Házi\BookClub\obj\Debug\net8.0\BookClub.AssemblyInfo.cs
+D:\Hazi2\FullKeszHazi\Házi\BookClub\obj\Debug\net8.0\BookClub.csproj.CoreCompileInputs.cache
+D:\Hazi2\FullKeszHazi\Házi\BookClub\obj\Debug\net8.0\BookClub.dll
+D:\Hazi2\FullKeszHazi\Házi\BookClub\obj\Debug\net8.0\refint\BookClub.dll
+D:\Hazi2\FullKeszHazi\Házi\BookClub\obj\Debug\net8.0\BookClub.pdb
+D:\Hazi2\FullKeszHazi\Házi\BookClub\obj\Debug\net8.0\BookClub.genruntimeconfig.cache
+D:\Hazi2\FullKeszHazi\Házi\BookClub\obj\Debug\net8.0\ref\BookClub.dll
+D:\Hazi2\FullKeszHazi\Házi\BookClub\obj\Debug\net8.0\BookClub.csproj.Up2Date
